@@ -1,0 +1,15 @@
+# data (too large, stays local)
+data/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# models and experiments
+*.pt
+*.pth
+*.onnx
+mlruns/
+
+# archives
+*.zip
